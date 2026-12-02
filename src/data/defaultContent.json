@@ -1,0 +1,908 @@
+{
+  "brand": {
+    "name": "Vishal Yadav",
+    "logoText": "VY.",
+    "logoUrl": "",
+    "faviconUrl": "/favicon.svg",
+    "siteName": "Vishal.dev",
+    "headerCtaLabel": "",
+    "headerCtaHref": ""
+  },
+  "navigation": [
+    {
+      "id": "work",
+      "label": "Work",
+      "href": "#work",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "href": "#services",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "href": "#about",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "href": "#experience",
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "href": "#contact",
+      "enabled": true,
+      "order": 5
+    }
+  ],
+  "sections": [
+    {
+      "id": "work",
+      "enabled": true,
+      "order": 1,
+      "label": "Selected work",
+      "heading": "Selected|projects.",
+      "description": "Client work, professional experience, and products I built independently. Each project shows the problem and my contribution."
+    },
+    {
+      "id": "services",
+      "enabled": true,
+      "order": 2,
+      "label": "How I can help",
+      "heading": "What I can|build with you.",
+      "description": "Tell me what your business needs. I can help shape the scope, then build the parts that matter."
+    },
+    {
+      "id": "about",
+      "enabled": true,
+      "order": 3,
+      "label": "About",
+      "heading": "React interfaces.|Node APIs.",
+      "description": ""
+    },
+    {
+      "id": "experience",
+      "enabled": true,
+      "order": 4,
+      "label": "Experience",
+      "heading": "Professional experience.",
+      "description": ""
+    },
+    {
+      "id": "skills",
+      "enabled": true,
+      "order": 5,
+      "label": "Tools and technologies",
+      "heading": "Tools I use.",
+      "description": ""
+    },
+    {
+      "id": "education",
+      "enabled": true,
+      "order": 6,
+      "label": "Background",
+      "heading": "Education &|training.",
+      "description": "I completed my BCA in 2025 and continue practicing data structures and algorithms in Java."
+    },
+    {
+      "id": "testimonials",
+      "enabled": false,
+      "order": 7,
+      "label": "Testimonials",
+      "heading": "Client words.",
+      "description": ""
+    },
+    {
+      "id": "contact",
+      "enabled": true,
+      "order": 8,
+      "label": "Contact",
+      "heading": "Let's discuss|your project.",
+      "description": "Tell me what you're building, who it's for, and when you'd like to start. You can email me directly or use the form."
+    }
+  ],
+  "hero": {
+    "eyebrow": "Full-stack developer · Noida, India",
+    "firstName": "Vishal",
+    "lastName": "Yadav.",
+    "statement": "I build useful websites and web applications for businesses.",
+    "description": "My work spans training platforms, recipe tools, and e-commerce workflows, from the interface through the API and database.",
+    "portraitUrl": "/portrait.jpg",
+    "backgroundImageUrl": "",
+    "portraitAlt": "Vishal Yadav wearing a dark blazer",
+    "portraitCaption": "Noida, Uttar Pradesh",
+    "primaryCta": {
+      "label": "Discuss a project",
+      "href": "#contact"
+    },
+    "secondaryCta": {
+      "label": "Explore my work",
+      "href": "#work"
+    },
+    "availability": "Available for freelance projects and developer roles"
+  },
+  "work": {
+    "moreLabel": "More on GitHub",
+    "moreHeading": "Additional projects."
+  },
+  "projects": [
+    {
+      "id": "fast-printers",
+      "slug": "fast-printers",
+      "title": "Fast Printers",
+      "subtitle": "Web-to-print e-commerce platform",
+      "contextLabel": "Company project",
+      "role": "MERN Stack Developer at Isynbus Technologies",
+      "category": "Full Stack",
+      "description": "Company project: a web-to-print e-commerce platform with dynamic product configuration, customized pricing, and order management.",
+      "summary": "Worked on REST APIs, MariaDB operations, rule-based pricing, quantity discounts, checkout workflows, payment integration, and admin features.",
+      "problemStatement": "Print orders need configurable products, accurate pricing, and a workable checkout flow.",
+      "responsibilities": [
+        "Built REST APIs and database operations with Node.js, Express.js, Sequelize ORM, and MariaDB.",
+        "Implemented rule-based pricing, quantity discounts, and custom product pricing.",
+        "Worked on payment integration, checkout workflows, admin functionality, and debugging."
+      ],
+      "features": [
+        "Dynamic product configuration",
+        "Rule-based pricing and quantity discounts",
+        "Order management and checkout",
+        "Admin functionality"
+      ],
+      "technicalDetails": "The project used Node.js, Express.js, Sequelize ORM, and MariaDB for API and database work.",
+      "techStack": [
+        "Node.js",
+        "Express.js",
+        "Sequelize ORM",
+        "MariaDB"
+      ],
+      "repositoryUrl": "",
+      "liveDemoUrl": "https://fastprinter.codesmile.in/",
+      "thumbnailUrl": "",
+      "screenshots": [],
+      "result": "",
+      "challenges": "",
+      "solution": "",
+      "clientName": "",
+      "duration": "",
+      "seoTitle": "",
+      "seoDescription": "",
+      "featured": true,
+      "status": "published",
+      "visibility": "public",
+      "order": 1
+    },
+    {
+      "id": "balaji-computer",
+      "slug": "balaji-computer",
+      "title": "Balaji Computer",
+      "subtitle": "Computer training website and portal",
+      "contextLabel": "Freelance project",
+      "role": "Freelance full-stack developer",
+      "category": "Full Stack",
+      "description": "A website and portal for a computer training institute, combining course discovery with enrollment and management workflows.",
+      "summary": "Built a React and Node.js application with course listings, enrollment flows, role-based dashboards, and tools for managing institute operations.",
+      "problemStatement": "A training institute needs a clear way to present its courses and manage the steps that follow a student's interest in enrolling.",
+      "responsibilities": [
+        "Built responsive course browsing and enrollment interfaces.",
+        "Developed student, faculty, and admin routes and dashboard workflows.",
+        "Connected the frontend to Express APIs and MongoDB for course and enrollment data."
+      ],
+      "features": [
+        "Course browsing and filtering",
+        "Enrollment flow",
+        "Role-based student, faculty, and admin dashboards",
+        "Institute management modules"
+      ],
+      "technicalDetails": "The repository contains a React frontend and an Express backend with MongoDB models and routes for courses, enrollments, and institute management.",
+      "techStack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS"
+      ],
+      "repositoryUrl": "https://github.com/student-vishalyadav/Balaji_Computer",
+      "liveDemoUrl": "https://balaji-computer-drab.vercel.app",
+      "thumbnailUrl": "",
+      "screenshots": [],
+      "result": "",
+      "challenges": "",
+      "solution": "",
+      "clientName": "",
+      "duration": "",
+      "seoTitle": "",
+      "seoDescription": "",
+      "featured": true,
+      "status": "published",
+      "visibility": "public",
+      "order": 2
+    },
+    {
+      "id": "recipe-application",
+      "slug": "recipe-application",
+      "title": "Recipe Application",
+      "subtitle": "Recipe management web app",
+      "contextLabel": "Freelance project",
+      "role": "Freelance full-stack developer",
+      "category": "Full Stack",
+      "description": "A MERN application for browsing and managing recipes, with account sign-up and sign-in.",
+      "summary": "Built recipe create, read, update, and delete flows backed by Express APIs and MongoDB, alongside JWT-based user authentication.",
+      "problemStatement": "People need a straightforward place to keep and manage recipes with their ingredients and instructions.",
+      "responsibilities": [
+        "Built recipe pages and forms in React.",
+        "Implemented REST endpoints for creating, reading, editing, and deleting recipes.",
+        "Added user registration and login with hashed passwords and JWT authentication."
+      ],
+      "features": [
+        "Recipe browsing and detail views",
+        "Recipe creation and editing",
+        "Recipe deletion",
+        "Account registration and sign-in"
+      ],
+      "technicalDetails": "The repository includes a React frontend, Express routes and controllers, MongoDB models for recipes and users, bcrypt password hashing, and JWT token generation.",
+      "techStack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT"
+      ],
+      "repositoryUrl": "https://github.com/student-vishalyadav/Recipe-Application",
+      "liveDemoUrl": "",
+      "thumbnailUrl": "",
+      "screenshots": [],
+      "result": "",
+      "challenges": "",
+      "solution": "",
+      "clientName": "",
+      "duration": "",
+      "seoTitle": "",
+      "seoDescription": "",
+      "featured": true,
+      "status": "published",
+      "visibility": "public",
+      "order": 3
+    },
+    {
+      "id": "rebook",
+      "slug": "rebook",
+      "title": "Rebook",
+      "subtitle": "Second-hand academic book marketplace",
+      "contextLabel": "Personal project",
+      "role": "Personal project",
+      "category": "Full Stack",
+      "description": "A self-developed marketplace for second-hand academic books with listings, filters, pagination, and responsive pages.",
+      "summary": "Built secure JWT authentication, protected routes, role-based access control, REST APIs, and MongoDB integration using React.js and Tailwind CSS on the frontend.",
+      "problemStatement": "Students need a way to list and discover second-hand academic books.",
+      "responsibilities": [
+        "Built JWT authentication, protected routes, and role-based access control.",
+        "Created book listings, category filters, pagination, and responsive React.js pages.",
+        "Developed REST APIs and integrated MongoDB."
+      ],
+      "features": [
+        "Book listings with category filters",
+        "Pagination",
+        "JWT authentication and protected routes",
+        "Role-based access control",
+        "Responsive UI"
+      ],
+      "technicalDetails": "The project uses React.js, Tailwind CSS, REST APIs, JWT, and MongoDB.",
+      "techStack": [
+        "React.js",
+        "Tailwind CSS",
+        "MongoDB",
+        "JWT",
+        "REST APIs"
+      ],
+      "repositoryUrl": "https://github.com/student-vishalyadav/ReBook",
+      "liveDemoUrl": "",
+      "thumbnailUrl": "",
+      "screenshots": [],
+      "result": "",
+      "challenges": "",
+      "solution": "",
+      "clientName": "",
+      "duration": "",
+      "seoTitle": "",
+      "seoDescription": "",
+      "featured": true,
+      "status": "published",
+      "visibility": "public",
+      "order": 4
+    }
+  ],
+  "additionalProjects": [
+    {
+      "id": "additional-1",
+      "title": "Social Media Backend API",
+      "description": "Node.js and Express API with JWT authentication, posts, likes, comments, rate limiting, and security middleware.",
+      "stack": "Node.js / Express.js / MongoDB",
+      "repositoryUrl": "https://github.com/student-vishalyadav/Social-Media-Backend-API",
+      "liveDemoUrl": "",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "additional-2",
+      "title": "Delta Project",
+      "description": "An Airbnb-style listings application with image uploads and server-rendered pages.",
+      "stack": "Node.js / Express.js / MongoDB / EJS",
+      "repositoryUrl": "https://github.com/student-vishalyadav/Delta-project",
+      "liveDemoUrl": "",
+      "visible": true,
+      "order": 2
+    }
+  ],
+  "services": [
+    {
+      "id": "business-sites",
+      "title": "Business websites",
+      "description": "Responsive websites that explain your services, organize content clearly, and make it easy for people to get in touch.",
+      "features": [
+        "Responsive pages",
+        "Service or course listings",
+        "Contact and inquiry flows"
+      ],
+      "icon": "",
+      "ctaLabel": "",
+      "ctaHref": "",
+      "pricing": "",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "web-apps",
+      "title": "Custom web applications",
+      "description": "Practical workflows for your team or customers, from account access and forms to dashboards and data management.",
+      "features": [
+        "React interfaces",
+        "Authentication",
+        "Dashboards and CRUD workflows"
+      ],
+      "icon": "",
+      "ctaLabel": "",
+      "ctaHref": "",
+      "pricing": "",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "backend-apis",
+      "title": "Backend and APIs",
+      "description": "Node.js and Express APIs connected to the data and business rules your application needs.",
+      "features": [
+        "REST APIs",
+        "MongoDB or SQL integration",
+        "Authentication and error handling"
+      ],
+      "icon": "",
+      "ctaLabel": "",
+      "ctaHref": "",
+      "pricing": "",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "commerce",
+      "title": "Commerce features",
+      "description": "Product options, pricing logic, checkout, and order workflows informed by my work on Fast Printers.",
+      "features": [
+        "Product configuration",
+        "Custom pricing",
+        "Checkout and order flows"
+      ],
+      "icon": "",
+      "ctaLabel": "",
+      "ctaHref": "",
+      "pricing": "",
+      "visible": true,
+      "order": 4
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      "I'm a developer based in Noida. My work spans React and Next.js interfaces, Node.js and Express APIs, and SQL and NoSQL databases.",
+      "My freelance work includes Balaji Computer, a training-institute platform, and a recipe application. At Isynbus, I worked on product configuration, custom pricing, checkout, and order management.",
+      "I'm available for freelance projects and open to Junior MERN Stack or Node.js developer roles."
+    ],
+    "location": "Noida, Uttar Pradesh",
+    "careerObjective": "Full-stack developer in Noida building websites, web applications, and APIs for clients. Also open to Junior MERN Stack and Node.js roles.",
+    "highlights": [],
+    "showProfileImage": false,
+    "profileImageUrl": ""
+  },
+  "experience": [
+    {
+      "id": "experience-1",
+      "role": "MERN Stack Developer",
+      "company": "Isynbus Technologies Private Limited",
+      "period": "May 2026 – October 2026",
+      "startDate": "2026-05",
+      "endDate": "2026-10",
+      "current": false,
+      "location": "Noida, Uttar Pradesh",
+      "employmentType": "Full time",
+      "description": "Developed and maintained full-stack web applications using React.js, Next.js, Node.js, and Express.js.",
+      "responsibilities": [
+        "Built and integrated REST APIs with MySQL and MariaDB using Sequelize ORM.",
+        "Implemented dynamic product configurations, backend business logic, and database-driven features.",
+        "Contributed to customized product pricing, order management, and checkout workflows.",
+        "Debugged frontend and backend issues to improve functionality and user experience."
+      ],
+      "achievements": [],
+      "technologies": [
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "MySQL",
+        "MariaDB",
+        "Sequelize ORM"
+      ],
+      "companyUrl": "",
+      "logoUrl": "",
+      "visible": true,
+      "order": 1
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "description": "Responsive user interfaces and application state.",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "description": "APIs and application logic.",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "description": "SQL and NoSQL data integration.",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "tools",
+      "title": "Tools & Concepts",
+      "description": "Development workflow and application integration.",
+      "visible": true,
+      "order": 4
+    }
+  ],
+  "skills": [
+    {
+      "id": "frontend-0",
+      "name": "HTML",
+      "category": "frontend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "frontend-1",
+      "name": "CSS",
+      "category": "frontend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "frontend-2",
+      "name": "React.js",
+      "category": "frontend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "frontend-3",
+      "name": "Next.js",
+      "category": "frontend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "frontend-4",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "frontend-5",
+      "name": "Bootstrap",
+      "category": "frontend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "backend-0",
+      "name": "Node.js",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "backend-1",
+      "name": "Express.js",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "backend-2",
+      "name": "REST APIs",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "backend-3",
+      "name": "JWT",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "backend-4",
+      "name": "MVC",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "backend-5",
+      "name": "Authentication",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "backend-6",
+      "name": "CRUD Operations",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "backend-7",
+      "name": "Error Handling",
+      "category": "backend",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "databases-0",
+      "name": "MongoDB",
+      "category": "databases",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "databases-1",
+      "name": "MySQL",
+      "category": "databases",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "databases-2",
+      "name": "MariaDB",
+      "category": "databases",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "databases-3",
+      "name": "Sequelize ORM",
+      "category": "databases",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "tools-0",
+      "name": "Git",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "tools-1",
+      "name": "GitHub",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "tools-2",
+      "name": "Postman",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "tools-3",
+      "name": "Cloudinary",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "tools-4",
+      "name": "VS Code",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "tools-5",
+      "name": "API Integration",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "tools-6",
+      "name": "State Management",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "tools-7",
+      "name": "Responsive UI",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "tools-8",
+      "name": "Java (DSA practice)",
+      "category": "tools",
+      "description": "",
+      "iconUrl": "",
+      "proficiency": "",
+      "featured": false,
+      "visible": true,
+      "order": 8
+    }
+  ],
+  "education": [
+    {
+      "id": "education-1",
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "Maharana Pratap College of Professional Studies, Kanpur",
+      "university": "",
+      "period": "2022 – 2025",
+      "startDate": "2022",
+      "endDate": "2025",
+      "specialization": "",
+      "grade": "",
+      "description": "",
+      "logoUrl": "",
+      "achievements": [],
+      "visible": true,
+      "order": 1
+    }
+  ],
+  "certifications": [
+    {
+      "id": "certification-1",
+      "title": "Full Stack Web Development Training",
+      "issuer": "Ducat",
+      "issueDate": "April 2026",
+      "expiryDate": "",
+      "credentialId": "",
+      "verificationUrl": "",
+      "mediaUrl": "",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "certification-2",
+      "title": "The Complete Web Development Bootcamp",
+      "issuer": "Udemy (Dr. Angela Yu)",
+      "issueDate": "March 2025",
+      "expiryDate": "",
+      "credentialId": "",
+      "verificationUrl": "",
+      "mediaUrl": "",
+      "visible": true,
+      "order": 2
+    }
+  ],
+  "testimonials": [],
+  "contact": {
+    "email": "vishl0452@gmail.com",
+    "phone": "+91 979 240 3759",
+    "location": "Noida, Uttar Pradesh",
+    "whatsappUrl": "",
+    "availability": "Available for freelance projects and developer roles",
+    "formHint": "Share the idea, the main features you need, and your preferred timeline.",
+    "socialLinks": {
+      "github": "https://github.com/student-vishalyadav",
+      "linkedin": "https://www.linkedin.com/in/vishal-yadav-bb1797253",
+      "email": "mailto:vishl0452@gmail.com"
+    }
+  },
+  "footer": {
+    "copyrightText": "Vishal Yadav",
+    "description": "",
+    "logoText": "VY.",
+    "ctaLabel": "",
+    "ctaHref": "",
+    "links": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "href": "https://github.com/student-vishalyadav",
+        "enabled": true,
+        "order": 1
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/vishal-yadav-bb1797253",
+        "enabled": true,
+        "order": 2
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "href": "mailto:vishl0452@gmail.com",
+        "enabled": true,
+        "order": 3
+      }
+    ]
+  },
+  "resume": {
+    "url": "/Vishal-Yadav-Resume.pdf",
+    "visible": true,
+    "updatedAt": ""
+  },
+  "appearance": {
+    "paper": "#f6f5f0",
+    "surface": "#fffefa",
+    "ink": "#20221f",
+    "muted": "#565951",
+    "line": "#d0d1c9",
+    "accent": "#a6412b",
+    "dark": "#20221f",
+    "headingFont": "Helvetica Neue",
+    "bodyFont": "Helvetica Neue",
+    "motion": "subtle"
+  },
+  "seo": {
+    "title": "Vishal Yadav | Full-Stack Developer for Websites and Web Apps",
+    "description": "Vishal Yadav is a full-stack developer in Noida building business websites, web applications, and APIs. Explore freelance projects and get in touch.",
+    "keywords": "Vishal Yadav, freelance full-stack developer, web developer Noida, business websites, web applications, MERN, React, Node.js",
+    "canonicalUrl": "",
+    "ogTitle": "Vishal Yadav | Full-Stack Developer",
+    "ogDescription": "Business websites, web applications, and APIs by Vishal Yadav. Explore client and independent projects.",
+    "ogImageUrl": "/portrait.jpg",
+    "robots": "index,follow"
+  },
+  "settings": {
+    "status": "active",
+    "maintenanceMessage": "The portfolio is temporarily unavailable.",
+    "timezone": "Asia/Kolkata",
+    "analyticsEnabled": false
+  }
+}
